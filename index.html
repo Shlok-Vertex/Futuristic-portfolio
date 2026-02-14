@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan | Frontend Developer & UI/UX Designer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen with NEW ORB -->
+    <div id="loading-screen">
+        <div class="loader-container">
+            <div class="new-orb-loader">
+                <div class="loader-orb">
+                    <div class="loader-orb-glow"></div>
+                    <div class="loader-orb-particles">
+                        <div class="loader-particle"></div>
+                        <div class="loader-particle"></div>
+                        <div class="loader-particle"></div>
+                        <div class="loader-particle"></div>
+                        <div class="loader-particle"></div>
+                        <div class="loader-particle"></div>
+                        <div class="loader-particle"></div>
+                        <div class="loader-particle"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="loader-text">Loading Portfolio<span class="dots"></span></div>
+        </div>
+    </div>
+
+    <!-- Dynamic Crystal Background -->
+    <div class="crystal-background">
+        <div class="crystal crystal-1"></div>
+        <div class="crystal crystal-2"></div>
+        <div class="crystal crystal-3"></div>
+        <div class="crystal crystal-4"></div>
+        <div class="crystal crystal-5"></div>
+        <div class="crystal crystal-6"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Alex Morgan<span class="logo-dot">.</span></a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section home-section">
+            <div class="container">
+                <div class="home-content">
+                    <div class="intro-text">
+                        <h1 class="typing-text">Hi, I'm <span class="highlight">Alex Morgan</span></h1>
+                        <div class="typing-subtext">
+                            <span class="static-text">I'm a </span>
+                            <span class="dynamic-text" id="dynamic-text"></span>
+                        </div>
+                        <p class="intro-description">Crafting digital experiences with code and creativity. I build modern, responsive, and user-friendly web applications.</p>
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                    </div>
+                    
+                    <div class="profile-container">
+                        <div class="profile-glass">
+                            <div class="profile-image-wrapper">
+                                <div class="profile-image">
+                                    <!-- Placeholder for profile image -->
+                                    <div class="profile-placeholder">
+                                        <i class="fas fa-user"></i>
+                                    </div>
+                                    <div class="profile-glow"></div>
+                                </div>
+                                <!-- Floating skills around profile -->
+                                <div class="floating-skill" data-skill="HTML">
+                                    <i class="fab fa-html5"></i>
+                                </div>
+                                <div class="floating-skill" data-skill="CSS">
+                                    <i class="fab fa-css3-alt"></i>
+                                </div>
+                                <div class="floating-skill" data-skill="JavaScript">
+                                    <i class="fab fa-js"></i>
+                                </div>
+                                <div class="floating-skill" data-skill="PHP">
+                                    <i class="fab fa-php"></i>
+                                </div>
+                                <div class="floating-skill" data-skill="MySQL">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="floating-skill" data-skill="Java">
+                                    <i class="fab fa-java"></i>
+                                </div>
+                                <div class="floating-skill" data-skill="Python">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <div class="floating-skill" data-skill="React">
+                                    <i class="fab fa-react"></i>
+                                </div>
+                            </div>
+                            <div class="profile-info">
+                                <h3>Alex Morgan</h3>
+                                <p>Frontend Developer & UI/UX Designer</p>
+                                <div class="profile-stats">
+                                    <div class="stat">
+                                        <span class="stat-number">50+</span>
+                                        <span class="stat-label">Projects</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">5+</span>
+                                        <span class="stat-label">Years</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">100%</span>
+                                        <span class="stat-label">Satisfaction</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Professional Frontend Developer & UI/UX Designer</h3>
+                        <p>I'm a passionate developer with over 5 years of experience creating modern, responsive, and user-centric web applications. My expertise spans across frontend development, UI/UX design, and interactive web experiences.</p>
+                        <p>I believe in writing clean, efficient code and creating intuitive user interfaces that provide exceptional experiences across all devices.</p>
+                        <div class="about-features">
+                            <div class="feature">
+                                <i class="fas fa-code"></i>
+                                <h4>Clean Code</h4>
+                                <p>Well-structured, semantic, and maintainable code</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-mobile-alt"></i>
+                                <h4>Fully Responsive</h4>
+                                <p>Flawless experience across all devices</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bolt"></i>
+                                <h4>Fast & Optimized</h4>
+                                <p>Performance-optimized for speed and efficiency</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-cards">
+                        <div class="glass-card about-card">
+                            <div class="card-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <h4>UI/UX Design</h4>
+                            <p>Creating intuitive and visually appealing user interfaces with a focus on user experience.</p>
+                        </div>
+                        <div class="glass-card about-card">
+                            <div class="card-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h4>Frontend Development</h4>
+                            <p>Building modern web applications with HTML, CSS, and JavaScript.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+                <p class="section-subtitle">A selection of my recent work and personal projects</p>
+                <div class="projects-grid">
+                    <!-- Project cards will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section services-section">
+            <div class="container">
+                <h2 class="section-title">My <span class="highlight">Services</span></h2>
+                <div class="services-grid">
+                    <div class="glass-card service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Custom, responsive websites and web applications built with modern technologies and best practices.</p>
+                        <div class="service-tech">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                    <div class="glass-card service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>User-centered design solutions that are both beautiful and functional, enhancing user engagement.</p>
+                        <div class="service-tech">
+                            <span>Figma</span>
+                            <span>Adobe XD</span>
+                            <span>Prototyping</span>
+                        </div>
+                    </div>
+                    <div class="glass-card service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Responsive Design</h3>
+                        <p>Ensuring your website looks and works perfectly on all devices from desktop to mobile.</p>
+                        <div class="service-tech">
+                            <span>Flexbox</span>
+                            <span>CSS Grid</span>
+                            <span>Media Queries</span>
+                        </div>
+                    </div>
+                    <div class="glass-card service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Performance Optimization</h3>
+                        <p>Optimizing websites for speed, SEO, and overall performance to improve user experience.</p>
+                        <div class="service-tech">
+                            <span>Lighthouse</span>
+                            <span>Web Vitals</span>
+                            <span>SEO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section with ORBITING SKILLS -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+                <div class="skills-content">
+                    <div class="skills-search">
+                        <div class="search-container">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="skill-search" placeholder="Search skills...">
+                        </div>
+                        <p class="search-hint">Type to filter skills. Skills will orbit around the sphere based on your search.</p>
+                    </div>
+                    
+                    <div class="skills-orb-container">
+                        <div class="orbital-skills-container" id="orbital-skills-container">
+                            <!-- Orbiting skills will be added here by JavaScript -->
+                        </div>
+                        <div class="animated-orb" id="animated-orb">
+                            <div class="orb-inner"></div>
+                            <div class="orb-glow"></div>
+                        </div>
+                        <div class="orb-label">Interactive Skills Orbiter</div>
+                    </div>
+                    
+                    <div class="skills-list" id="skills-list">
+                        <!-- Static skills list (hidden by CSS) -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <h2 class="section-title">Education & <span class="highlight">Certificates</span></h2>
+                
+                <div class="education-timeline">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2014 - 2018</div>
+                            <h3>Bachelor of Computer Science</h3>
+                            <h4>Stanford University</h4>
+                            <p>Graduated with honors. Focus on web technologies, human-computer interaction, and software engineering.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2018 - 2019</div>
+                            <h3>Frontend Web Development Bootcamp</h3>
+                            <h4>Code Academy</h4>
+                            <p>Intensive program focusing on modern frontend technologies, responsive design, and JavaScript frameworks.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2019 - 2020</div>
+                            <h3>UI/UX Design Specialization</h3>
+                            <h4>Interaction Design Foundation</h4>
+                            <p>Advanced training in user research, interaction design, prototyping, and design thinking methodologies.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certificates-section">
+                    <h3 class="sub-section-title">Certificates</h3>
+                    <div class="certificates-grid">
+                        <div class="glass-card certificate-card">
+                            <div class="certificate-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h4>Google UX Design Professional</h4>
+                            <p>Google Career Certificates</p>
+                            <button class="btn btn-secondary view-certificate" data-certificate="google-ux">View Certificate</button>
+                        </div>
+                        <div class="glass-card certificate-card">
+                            <div class="certificate-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h4>Frontend Developer Certification</h4>
+                            <p>FreeCodeCamp</p>
+                            <button class="btn btn-secondary view-certificate" data-certificate="frontend-dev">View Certificate</button>
+                        </div>
+                        <div class="glass-card certificate-card">
+                            <div class="certificate-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h4>JavaScript Algorithms & Data Structures</h4>
+                            <p>FreeCodeCamp</p>
+                            <button class="btn btn-secondary view-certificate" data-certificate="js-algorithms">View Certificate</button>
+                        </div>
+                        <div class="glass-card certificate-card">
+                            <div class="certificate-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h4>Responsive Web Design</h4>
+                            <p>FreeCodeCamp</p>
+                            <button class="btn btn-secondary view-certificate" data-certificate="responsive-design">View Certificate</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="glass-card contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h4>Email</h4>
+                            <p>alex.morgan@example.com</p>
+                        </div>
+                        <div class="glass-card contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h4>Phone</h4>
+                            <p>+1 (123) 456-7890</p>
+                        </div>
+                        <div class="glass-card contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h4>Location</h4>
+                            <p>San Francisco, CA</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container glass-card">
+                        <h3>Send me a message</h3>
+                        <p>Fill out the form below and I'll get back to you as soon as possible.</p>
+                        
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                                <div class="error-message" id="name-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                                <div class="error-message" id="email-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <div class="error-message" id="message-error"></div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fab fa-whatsapp"></i> Send via WhatsApp
+                            </button>
+                            
+                            <div class="form-note">
+                                <i class="fas fa-info-circle"></i> This will open WhatsApp with your pre-filled message
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#home">Alex Morgan<span class="logo-dot">.</span></a>
+                    <p>Frontend Developer & UI/UX Designer creating digital experiences.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Connect with me</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-codepen"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2023</span> Alex Morgan. All rights reserved.</p>
+                <p>Designed and developed with <i class="fas fa-heart"></i> by Alex Morgan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Certificate Modal -->
+    <div class="modal" id="certificate-modal">
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-body">
+                <h3 id="certificate-title">Certificate Title</h3>
+                <div class="certificate-preview" id="certificate-preview">
+                    <!-- Certificate preview will be shown here -->
+                    <div class="certificate-placeholder">
+                        <i class="fas fa-award"></i>
+                        <p>Certificate preview would be displayed here</p>
+                    </div>
+                </div>
+                <p class="certificate-note">This is a sample certificate preview. In a real portfolio, this would show the actual certificate.</p>
+                <a href="#" class="btn btn-primary" id="download-certificate" target="_blank">
+                    <i class="fas fa-download"></i> Download Certificate
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
